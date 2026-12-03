@@ -24,15 +24,16 @@ input, textarea {
 }
 
 button {
-    background-color: blue;
+    background-color: rgb(89, 161, 211);
     color: white;
     padding: 10px 15px;
-    border: none;
+    border: 6px;
     cursor: pointer;
+    border-radius: 8px
 }
 
 button:hover {
-    background-color: darkblue;
+    background-color: rgb(132, 132, 228);
 }
 
 .post {
